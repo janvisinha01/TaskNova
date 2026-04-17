@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskNova — AI Smart To-Do</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="todo-app">
+
+            <div class="app-header">
+                <div class="brand">
+                    <span class="brand-name">TaskNova</span>
+                    <span class="brand-ai">AI</span>
+                </div>
+                <div class="header-badges">
+                    <div class="streak-pill" id="streak-pill" title="Your daily streak">
+                        <i class="fa-solid fa-fire"></i>
+                        <span id="streak-count">0</span>
+                    </div>
+                    <button class="icon-pill" id="reminder-btn" title="Set daily reminder">
+                        <i class="fa-solid fa-bell"></i>
+                    </button>
+                    <button class="icon-pill" id="summary-btn" title="Daily summary">
+                        <i class="fa-solid fa-chart-simple"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="summary-panel" id="summary-panel" style="display:none">
+                <div class="summary-row">
+                    <div class="summary-stat">
+                        <span class="s-num" id="s-done">0</span>
+                        <span class="s-lbl">Done</span>
+                    </div>
+                    <div class="summary-stat">
+                        <span class="s-num" id="s-pending">0</span>
+                        <span class="s-lbl">Pending</span>
+                    </div>
+                    <div class="summary-stat">
+                        <span class="s-num" id="s-rate">0%</span>
+                        <span class="s-lbl">Rate</span>
+                    </div>
+                    <div class="summary-stat">
+                        <span class="s-num" id="s-streak">0🔥</span>
+                        <span class="s-lbl">Streak</span>
+                    </div>
+                </div>
+                <button class="ai-insight-btn" id="ai-insight-btn">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    Get AI Productivity Insight
+                </button>
+                <div class="ai-insight-box" id="ai-insight-box" style="display:none">
+                    <div class="ai-typing" id="ai-typing-text"></div>
+                </div>
+            </div>
+
+            <div class="reminder-panel" id="reminder-panel" style="display:none">
+                <p class="reminder-label"><i class="fa-solid fa-bell"></i> Daily Reminder Time</p>
+                <div class="reminder-row">
+                    <input type="time" id="reminder-time" value="09:00">
+                    <button class="set-reminder-btn" id="set-reminder-btn">Set</button>
+                </div>
+                <p class="reminder-status" id="reminder-status"></p>
+            </div>
+
+            <div class="stat-container">
+                <div class="details">
+                    <h3 id="progress-mood">Keep it Up!</h3>
+                    <div id="progressbar">
+                        <div id="progress"></div>
+                    </div>
+                </div>
+                <div class="stats-number">
+                    <p id="numbers">0 / 0</p>
+                </div>
+            </div>
+
+            <form class="input-area" id="task-form">
+                <input type="text" id="task-input" placeholder="Add a new task...">
+                <button type="submit" id="add-task-btn"><i class="fa-solid fa-plus"></i></button>
+            </form>
+
+            <div id="warning-msg" class="warning-msg" style="display:none;">
+                <i class="fa-solid fa-triangle-exclamation"></i> Please enter a task first!
+            </div>
+
+            <div class="filter-bar" id="filter-bar" style="display:none">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="active">Active</button>
+                <button class="filter-btn" data-filter="done">Done</button>
+            </div>
+
+            <div class="todos-container">
+                <ul id="task-list"></ul>
+                <img class="empty-image" src="./image/bg2.jpg" alt="empty">
+            </div>
+
+            <div class="app-footer" id="app-footer" style="display:none">
+                <button class="focus-btn" id="focus-btn">
+                    <i class="fa-solid fa-eye-slash"></i> Focus Mode
+                </button>
+                <span class="footer-date" id="footer-date"></span>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.9.1/tsparticles.confetti.bundle.min.js"></script>
+        <script src="config.js"></script>
+        <script src="script.js"></script>
+
+</body>
+</html>
