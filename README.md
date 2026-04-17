@@ -92,13 +92,17 @@ This is a static site — deploy anywhere with zero configuration.
 
 ## Screenshots
 
-[Empty State](image/emptystate.png)
+## Empty State
+![Empty State](image/emptystate.png)
 
-[Task Added](image/taskadded.png)
+## Task Added
+![Task Added](image/taskadded.png)
 
-[Task Completed](image/taskcompleted.png)
+## Task Completed
+![Task Completed](image/taskcompleted.png)
 
-[Validation State](image/validationstate.jpeg)
+## Validation State
+![Validation State](image/validationstate.jpeg)
 
 ---
 
